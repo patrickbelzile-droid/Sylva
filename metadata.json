@@ -1,0 +1,8 @@
+{
+  "name": "Sylva",
+  "description": "Interactive 3D glass Wardian terrarium with procedural flora, sculpted soil strata, dynamic day and night lighting, and interior weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
